@@ -1,11 +1,12 @@
 ## Hi, I'm Noam 👋
 
-**Computer Science & Mathematics student at the Hebrew University of Jerusalem**, looking for a student / junior software developer position.
+**Third-year Computer Science & Mathematics student at the Hebrew University of Jerusalem**, looking for a student / junior software developer position.
 
 I enjoy the algorithmic and mathematical side of computer science, and I like building practical tools, most recently with LLMs.
 
-- 🎓 B.Sc. Computer Science & Mathematics, Hebrew University of Jerusalem
-- 🏆 Algorithms – 100 · Data Structures – 94 · Calculus 1 – 97
+- 🎓 B.Sc. Computer Science & Mathematics, Hebrew University of Jerusalem (2024–2027) · **GPA 92**
+- 🏅 Dean's Excellence Award, Mathematics Department (2024)
+- 📚 Algorithms – 100 · Operating Systems – 99 · Computability & Complexity – 97 · Computer Networks – 97 · Calculus 1 – 97 · Data Structures – 94
 - 💼 Open to student and junior developer roles
 
 ### 🛠️ Tech
@@ -26,4 +27,4 @@ I enjoy the algorithmic and mathematical side of computer science, and I like bu
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/noam-melamed-39a284361/) · noamlamed@gmail.com
+[LinkedIn](https://www.linkedin.com/in/noam-melamed-39a284361/) · noam.lamed@gmail.com
