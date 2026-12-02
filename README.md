@@ -10,7 +10,7 @@ I enjoy the algorithmic and mathematical side of computer science, and I like bu
 
 ### 🛠️ Tech
 
-**Languages:** Python · C++ · C · Java · JavaScript (Node.js)
+**Languages:** Python · C++ · C · Java · JavaScript (Node.js)  
 **Libraries and tools:** NumPy · Matplotlib · pytest · Playwright · Google Gemini API · Git
 
 ### 📌 Featured projects
