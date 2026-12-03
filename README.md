@@ -20,6 +20,7 @@ I enjoy the algorithmic and mathematical side of computer science, and I like bu
 |---|---|---|
 | [**WhatsApp Job Radar**](https://github.com/noamlamed-cmyk/whatsapp-job-radar) | Bot that watches WhatsApp job groups, reads the linked job pages, and uses an LLM to alert me only about relevant junior roles | Node.js, Gemini, whatsapp-web.js |
 | [**AI Browser Agent**](https://github.com/noamlamed-cmyk/ai-browser-agent) | Autonomous agent where an LLM drives a real browser (observe → decide → act) to complete tasks given in plain language | Node.js, Playwright, Gemini |
+| [**uthreads**](https://github.com/noamlamed-cmyk/uthreads) | Preemptive user-level threads library: round-robin scheduler, context switching with `sigsetjmp`/`siglongjmp`, timer-driven preemption | C++, Linux |
 | [**MLP Neural Network**](https://github.com/noamlamed-cmyk/mlp-neural-network-cpp) | Neural network written from scratch in C++ that recognizes handwritten digits, with its own matrix library | C++ |
 | [**Jack Compiler**](https://github.com/noamlamed-cmyk/jack-compiler) | Tokenizer and recursive-descent parser for the Jack language (nand2tetris), with tests | Python |
 | [**Bricker Game**](https://github.com/noamlamed-cmyk/bricker-game) | Brick-breaker game with power-ups, built around the Strategy design pattern | Java |
